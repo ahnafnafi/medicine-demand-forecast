@@ -1,0 +1,185 @@
+{
+  "weeks": 300,
+  "from": "2014-01-12",
+  "to": "2019-10-06",
+  "avg_error_pct": {
+    "Average of three": 26.35647623914016,
+    "Gradient boosting": 26.518629394712274,
+    "ARIMA + yearly cycle": 26.583548141756083,
+    "Prophet": 27.41439009719862,
+    "Exponential smoothing": 28.178296533981765,
+    "8-week average": 29.138918722294502,
+    "Same weeks last year": 34.16658276268202,
+    "Last week": 34.35877617948286
+  },
+  "error_by_drug": {
+    "M01AB": {
+      "8-week average": 15.411129803116589,
+      "ARIMA + yearly cycle": 15.207683695659105,
+      "Average of three": 14.885733806846059,
+      "Exponential smoothing": 14.985782644913934,
+      "Gradient boosting": 15.10322832904125,
+      "Last week": 17.820340674661356,
+      "Prophet": 15.95884213514616,
+      "Same weeks last year": 21.426697328415106
+    },
+    "M01AE": {
+      "8-week average": 29.87427494584278,
+      "ARIMA + yearly cycle": 24.424356737337813,
+      "Average of three": 25.30052026435265,
+      "Exponential smoothing": 28.80201446774553,
+      "Gradient boosting": 23.917769540537407,
+      "Last week": 28.040925000233045,
+      "Prophet": 24.476344448397857,
+      "Same weeks last year": 28.118584404586144
+    },
+    "N02BA": {
+      "8-week average": 23.267613155903693,
+      "ARIMA + yearly cycle": 22.741857139190532,
+      "Average of three": 21.049694364479887,
+      "Exponential smoothing": 21.62434209262149,
+      "Gradient boosting": 19.567064479870165,
+      "Last week": 26.42307178779652,
+      "Prophet": 22.34358084239627,
+      "Same weeks last year": 26.16938893586719
+    },
+    "N02BE": {
+      "8-week average": 25.549678567988366,
+      "ARIMA + yearly cycle": 19.041427348156954,
+      "Average of three": 18.90440211206103,
+      "Exponential smoothing": 23.360685236054568,
+      "Gradient boosting": 19.54691448169554,
+      "Last week": 24.192452012329674,
+      "Prophet": 16.25775796015609,
+      "Same weeks last year": 20.38103166193795
+    },
+    "N05B": {
+      "8-week average": 16.98149575944488,
+      "ARIMA + yearly cycle": 18.306365467828762,
+      "Average of three": 16.54866040535703,
+      "Exponential smoothing": 16.50672041936915,
+      "Gradient boosting": 17.627368035617064,
+      "Last week": 17.64327936263172,
+      "Prophet": 20.6444631221723,
+      "Same weeks last year": 27.011051143664872
+    },
+    "N05C": {
+      "8-week average": 44.905660377358494,
+      "ARIMA + yearly cycle": 47.93447822009833,
+      "Average of three": 45.22860811646724,
+      "Exponential smoothing": 43.87910858930177,
+      "Gradient boosting": 45.8123867801635,
+      "Last week": 66.0377358490566,
+      "Prophet": 50.29299853005141,
+      "Same weeks last year": 67.9245283018868
+    },
+    "R03": {
+      "8-week average": 39.47423940420094,
+      "ARIMA + yearly cycle": 38.18360845586531,
+      "Average of three": 38.88612671323331,
+      "Exponential smoothing": 41.12135985468928,
+      "Gradient boosting": 39.81597467695524,
+      "Last week": 51.83110477411629,
+      "Prophet": 41.781655512498524,
+      "Same weeks last year": 47.18095709239255
+    },
+    "R06": {
+      "8-week average": 37.64725776450031,
+      "ARIMA + yearly cycle": 26.828608069911848,
+      "Average of three": 30.048064130324093,
+      "Exponential smoothing": 35.1463589671584,
+      "Gradient boosting": 30.758328833818027,
+      "Last week": 42.88129997503765,
+      "Prophet": 27.559478226770345,
+      "Same weeks last year": 35.12042323270553
+    }
+  },
+  "best_by_drug": {
+    "M01AB": "Average of three",
+    "M01AE": "Gradient boosting",
+    "N02BA": "Gradient boosting",
+    "N02BE": "Prophet",
+    "N05B": "Exponential smoothing",
+    "N05C": "Exponential smoothing",
+    "R03": "ARIMA + yearly cycle",
+    "R06": "ARIMA + yearly cycle"
+  },
+  "best_vs_8wk": {
+    "best": "Average of three",
+    "diff": -2.782442483154341,
+    "ci95": [
+      -5.161341401923324,
+      -0.5511416501109265
+    ]
+  },
+  "stock": {
+    "8-week average": [
+      {
+        "target": 0.8,
+        "stockout_weeks_pct": 17.548076923076923,
+        "demand_met_pct": 93.64670205020582,
+        "avg_leftover_weeks_of_stock": 0.616478118170086
+      },
+      {
+        "target": 0.85,
+        "stockout_weeks_pct": 13.942307692307693,
+        "demand_met_pct": 94.8585527792173,
+        "avg_leftover_weeks_of_stock": 0.7084495767433736
+      },
+      {
+        "target": 0.9,
+        "stockout_weeks_pct": 10.336538461538462,
+        "demand_met_pct": 97.2351189460806,
+        "avg_leftover_weeks_of_stock": 0.9978451760235152
+      },
+      {
+        "target": 0.95,
+        "stockout_weeks_pct": 6.009615384615385,
+        "demand_met_pct": 98.49971186628859,
+        "avg_leftover_weeks_of_stock": 1.3315226615622213
+      },
+      {
+        "target": 0.98,
+        "stockout_weeks_pct": 3.125,
+        "demand_met_pct": 99.04408927828395,
+        "avg_leftover_weeks_of_stock": 1.4879816289297776
+      }
+    ],
+    "ARIMA + yearly cycle": [
+      {
+        "target": 0.8,
+        "stockout_weeks_pct": 22.83653846153846,
+        "demand_met_pct": 92.82885479013801,
+        "avg_leftover_weeks_of_stock": 0.4673188605706609
+      },
+      {
+        "target": 0.85,
+        "stockout_weeks_pct": 16.826923076923077,
+        "demand_met_pct": 94.31584329053469,
+        "avg_leftover_weeks_of_stock": 0.5587994217755846
+      },
+      {
+        "target": 0.9,
+        "stockout_weeks_pct": 12.740384615384615,
+        "demand_met_pct": 96.36257239140332,
+        "avg_leftover_weeks_of_stock": 0.7738675507365189
+      },
+      {
+        "target": 0.95,
+        "stockout_weeks_pct": 8.413461538461538,
+        "demand_met_pct": 98.14084813877771,
+        "avg_leftover_weeks_of_stock": 1.0619314338370431
+      },
+      {
+        "target": 0.98,
+        "stockout_weeks_pct": 5.769230769230769,
+        "demand_met_pct": 98.65703936414492,
+        "avg_leftover_weeks_of_stock": 1.321623231414941
+      }
+    ]
+  },
+  "stock_weeks_for_98.5pct": {
+    "8-week average": 1.331605473783958,
+    "ARIMA + yearly cycle": 1.2426179466267826
+  }
+}
